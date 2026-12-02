@@ -5,3 +5,5 @@ Privacy and other policies for GoOnGo games and apps, served by GitHub Pages at 
 One folder per game, one subfolder per policy, each with an `index.html`:
 
 - `vipers-lair/privacy/` → https://goongo.github.io/policies/vipers-lair/privacy/ (source copy in GoOnGo/vipers-lair `docs/privacy/index.html`)
+- `hiit/privacy/` → https://goongo.github.io/policies/hiit/privacy/ (source copy in GoOnGo/hiit `docs/privacy/index.html`)
+- `hiit/terms/` → https://goongo.github.io/policies/hiit/terms/ (source copy in GoOnGo/hiit `docs/terms/index.html`)
