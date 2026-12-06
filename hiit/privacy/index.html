@@ -6,7 +6,7 @@
     <title>Interval Timer (HIIT) Privacy Policy</title>
     <meta
       name="description"
-      content="How the Interval Timer (HIIT) app handles data: workouts stay on your phone; anonymous usage analytics and consent-based ads from Google."
+      content="How the Interval Timer (HIIT) app handles data: workouts stay on your phone; anonymous usage analytics that you can turn off."
     />
     <style>
       :root {
@@ -129,29 +129,32 @@
   <body>
     <main>
       <h1>Interval Timer (HIIT) Privacy Policy</h1>
-      <p class="meta">Last updated 30 November 2026 · <a href="../terms/">Terms of use</a></p>
+      <p class="meta">Last updated 6 December 2026 · <a href="../terms/">Terms of use</a></p>
 
       <div class="summary">
         <p>
           Interval Timer (HIIT) needs no account. Your timers, sessions, workout history and
-          settings stay on your phone, and we never receive them. To improve the app and pay for it,
-          the app uses Google's Firebase Analytics, which records anonymous usage events such as
-          starting and finishing a workout, and Google AdMob, which shows banner ads outside
-          workouts. Ads are only personalised if you allow it, and you can change that choice at any
-          time.
+          settings stay on your phone, and we never receive them. To improve the app, it sends
+          anonymous usage events, such as starting and finishing a workout, to PostHog, an analytics
+          service. They never include your name or anything you type, are not used for advertising,
+          and you can turn them off under <b>Settings › Privacy › Share usage stats</b>. The app
+          shows no ads.
         </p>
       </div>
 
       <h2>What stays on your phone</h2>
       <p>
-        Everything you create in the app is stored only on your device: Quick start timers, saved
-        sessions, circuits and routines, your own exercises, workout history with feelings and
-        notes, and your settings. The app does not send any of this to us or to anyone else.
-        Deleting the app deletes it.
+        Everything you create in the app is stored only on your device: timers, saved sessions,
+        circuits and routines, your own exercises, workout history with feelings and notes, and your
+        settings. The app does not send any of this to us or to anyone else. Deleting the app
+        deletes it.
       </p>
 
       <h2>What the app collects</h2>
-      <p>When you are online, the app sends the following to Google, which processes it for us:</p>
+      <p>
+        Unless you turn usage stats off, the app sends the following to PostHog, which processes it
+        for us, when you are online:
+      </p>
       <table>
         <thead>
           <tr>
@@ -164,10 +167,11 @@
           <tr>
             <td>Usage events</td>
             <td>
-              A workout started, finished or closed, with whether it was a session or Quick start,
-              its planned and actual length, work and pause time, and how many intervals were done;
-              a session created or deleted; which screen was opened; the outcome of the ad consent
-              choice
+              A workout started, finished, ended early, saved, discarded or repeated, with whether
+              it was a session or the Timer, its planned and actual length, work time, how many
+              intervals were done and how hard you rated it; a session created or deleted; how many
+              routines were added and which built-in exercises they were; a setting changed and its
+              new value; which screen was opened; the app opened or put in the background
             </td>
             <td>
               To see which features are used, where workouts are cut short, and what to improve
@@ -176,27 +180,15 @@
           <tr>
             <td>App and device basics</td>
             <td>
-              App version, device model, operating system version, language, country or region
-              (worked out from your network address, not GPS), first open and how often the app is
-              used
+              App version and update, device type, operating system and version, and country or
+              region (worked out from your network address, not GPS; the address itself is not kept)
             </td>
             <td>To count users and spot problems on particular devices or versions</td>
           </tr>
           <tr>
-            <td>Random identifiers</td>
-            <td>A random app-instance ID created by Firebase on your device</td>
-            <td>To count sessions and returning use without knowing who you are</td>
-          </tr>
-          <tr>
-            <td>Advertising data</td>
-            <td>
-              Your device's advertising identifier (only where you allow it), your network address,
-              and how you interact with ads, such as views and taps
-            </td>
-            <td>
-              To show ads, limit how often you see the same one, measure them and prevent fraud;
-              and, only if you consent, to show ads that are more relevant to you
-            </td>
+            <td>Random identifier</td>
+            <td>A random ID created on your device the first time the app runs</td>
+            <td>To count returning use without knowing who you are</td>
           </tr>
         </tbody>
       </table>
@@ -209,40 +201,17 @@
           labels, never the names or notes you type
         </li>
         <li>Your precise location (the app never asks for GPS)</li>
+        <li>Advertising identifiers: the app does not track you across other apps or websites</li>
         <li>Health or fitness data from Apple Health, Health Connect or any sensor</li>
         <li>Photos, files, the microphone, or anything else on your device</li>
       </ul>
       <p>We do not sell your data.</p>
 
-      <h2>Ads and your choices</h2>
+      <h2>Your choice</h2>
       <p>
-        The app shows banner ads on the Timer, Sessions and History screens. Ads never appear while
-        a workout is starting or running, while it is paused or touch-locked, or on Session
-        complete. Nothing ad-related starts until you have finished your first workout.
-      </p>
-      <ul>
-        <li>
-          <b>Consent (European Economic Area, UK and other regions where it is required):</b> after
-          your first workout, Google's consent form asks whether ads may use your data. If you
-          decline, no ads that rely on consent are requested. You can change your choice at any time
-          under <b>Settings › Ad privacy choices</b>.
-        </li>
-        <li>
-          <b>iPhone and iPad:</b> the app asks permission to track. If you choose Ask App Not to
-          Track, the advertising identifier is not used and only non-personalised ads are shown. You
-          can change this in iOS Settings › Privacy &amp; Security › Tracking.
-        </li>
-        <li>
-          <b>Android:</b> you can reset or delete your advertising ID, or opt out of personalised
-          ads, in Android Settings › Privacy › Ads (or Google › Ads on some devices).
-        </li>
-      </ul>
-      <p>
-        Even non-personalised ads use some data, such as your network address and broad location, to
-        deliver and measure the ad. Google explains how it uses data from apps like this one at
-        <a href="https://policies.google.com/technologies/partner-sites"
-          >How Google uses information from sites or apps that use our services</a
-        >.
+        Usage stats are on by default. Turn off <b>Share usage stats</b> under
+        <b>Settings › Privacy</b> and the app stops sending events from this device straight away.
+        Your choice is kept until you change it.
       </p>
 
       <h2>How it is used and who handles it</h2>
@@ -253,19 +222,14 @@
       </p>
       <ul>
         <li>
-          <b>Google Firebase Analytics</b> processes usage events for us. Google keeps event data
-          for at most 14 months, then deletes it. See
-          <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a
-          >.
-        </li>
-        <li>
-          <b>Google AdMob</b> serves and measures ads under the
-          <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+          <b>PostHog</b> stores and processes usage events for us on servers in the European Union,
+          and keeps them for at most two years before deleting them. See the
+          <a href="https://posthog.com/privacy">PostHog privacy policy</a>.
         </li>
       </ul>
       <p>
-        Google may process this data on servers outside your country, including in the United
-        States.
+        If we add ads in the future, this policy will be updated before they are released to explain
+        what they use and the choices you have.
       </p>
 
       <h2>Accounts and sync</h2>
@@ -282,9 +246,10 @@
         use, and to complain to your data protection authority.
       </p>
       <ul>
+        <li><b>Stop sending data:</b> turn off <b>Settings › Privacy › Share usage stats</b>.</li>
         <li>
           <b>Remove everything on your device:</b> delete the app. This removes your workouts,
-          history and settings, and the app-instance ID.
+          history and settings, and the random ID.
         </li>
         <li>
           <b>Ask us to delete data:</b> because we hold nothing that identifies you by name, we
