@@ -137,8 +137,9 @@
           settings stay on your phone, and we never receive them. To improve the app, it sends
           anonymous usage events, such as starting and finishing a workout, to PostHog, an analytics
           service. They never include your name or anything you type, are not used for advertising,
-          and you can turn them off under <b>Settings › Privacy › Share usage stats</b>. The app
-          shows no ads.
+          and you can turn them off under <b>Settings › Privacy › Share usage stats</b>. If you send
+          us feedback from the app, we receive what you write and, only if you add it, your email
+          address. The app shows no ads.
         </p>
       </div>
 
@@ -193,11 +194,26 @@
         </tbody>
       </table>
 
+      <h2>Feedback you send</h2>
+      <p>
+        <b>Settings › Feedback</b> lets you send us an idea, a suggestion or a problem. Only when
+        you tap <b>Send</b>, the app sends your message, the topic you picked, your email address if
+        you chose to add one, and the app version, update and operating system with its version. It
+        goes to PostHog, which stores it for us and notifies us, with a new random ID each time, so
+        it is not linked to your usage events. Feedback is sent even if usage stats are off, because
+        you chose to send it. We use it only to read your feedback, improve the app and, if you gave
+        an email address, reply to you; we never add it to a mailing list. If you choose
+        <b>Email us</b> instead, your email goes to us through your own mail app.
+      </p>
+
       <h2>What we don't collect</h2>
       <ul>
-        <li>Your name, email address, phone number or contacts: the app has no sign-in</li>
         <li>
-          The content of your workouts, notes or history: event values are numbers and simple
+          Your name, email address, phone number or contacts: the app has no sign-in (you can add an
+          email address to feedback if you want a reply)
+        </li>
+        <li>
+          The content of your workouts, notes or history: usage event values are numbers and simple
           labels, never the names or notes you type
         </li>
         <li>Your precise location (the app never asks for GPS)</li>
@@ -222,8 +238,8 @@
       </p>
       <ul>
         <li>
-          <b>PostHog</b> stores and processes usage events for us on servers in the European Union,
-          and keeps them for at most two years before deleting them. See the
+          <b>PostHog</b> stores and processes usage events and feedback for us on servers in the
+          European Union, and keeps them for at most two years before deleting them. See the
           <a href="https://posthog.com/privacy">PostHog privacy policy</a>.
         </li>
       </ul>
@@ -254,7 +270,8 @@
         <li>
           <b>Ask us to delete data:</b> because we hold nothing that identifies you by name, we
           cannot look up your events directly, but we will help with any request and delete data
-          where we can match it.
+          where we can match it. Feedback you sent with your email address can be found by that
+          address.
         </li>
       </ul>
 
