@@ -6,7 +6,7 @@
     <title>Interval Timer (HIIT) Privacy Policy</title>
     <meta
       name="description"
-      content="How the Interval Timer (HIIT) app handles data: workouts stay on your phone; anonymous usage analytics that you can turn off."
+      content="How the Interval Timer (HIIT) app handles data: workouts stay on your phone; anonymous usage and crash reports that you can turn off."
     />
     <style>
       :root {
@@ -129,17 +129,17 @@
   <body>
     <main>
       <h1>Interval Timer (HIIT) Privacy Policy</h1>
-      <p class="meta">Last updated 6 December 2026 · <a href="../terms/">Terms of use</a></p>
+      <p class="meta">Last updated 23 December 2026 · <a href="../terms/">Terms of use</a></p>
 
       <div class="summary">
         <p>
           Interval Timer (HIIT) needs no account. Your timers, sessions, workout history and
           settings stay on your phone, and we never receive them. To improve the app, it sends
           anonymous usage events, such as starting and finishing a workout, to PostHog, an analytics
-          service. They never include your name or anything you type, are not used for advertising,
-          and you can turn them off under <b>Settings › Privacy › Share usage stats</b>. If you send
-          us feedback from the app, we receive what you write and, only if you add it, your email
-          address. The app shows no ads.
+          service, and anonymous crash and error reports to Expo. They never include your name or
+          anything you type, are not used for advertising, and you can turn them off under
+          <b>Settings › Privacy › Share usage stats</b>. If you send us feedback from the app, we
+          receive what you write and, only if you add it, your email address. The app shows no ads.
         </p>
       </div>
 
@@ -153,8 +153,8 @@
 
       <h2>What the app collects</h2>
       <p>
-        Unless you turn usage stats off, the app sends the following to PostHog, which processes it
-        for us, when you are online:
+        Unless you turn usage stats off, the app sends the following to PostHog and Expo, which
+        process it for us, when you are online:
       </p>
       <table>
         <thead>
@@ -187,9 +187,20 @@
             <td>To count users and spot problems on particular devices or versions</td>
           </tr>
           <tr>
-            <td>Random identifier</td>
-            <td>A random ID created on your device the first time the app runs</td>
-            <td>To count returning use without knowing who you are</td>
+            <td>Crash and error reports (from version 1.2.0)</td>
+            <td>
+              What went wrong and where in the app's code, how long the app took to start, and the
+              app and device basics above
+            </td>
+            <td>To find and fix crashes and errors</td>
+          </tr>
+          <tr>
+            <td>Random identifiers</td>
+            <td>
+              Random IDs created on your device the first time the app runs, one for usage events
+              and one for crash reports
+            </td>
+            <td>To count returning use and affected devices without knowing who you are</td>
           </tr>
         </tbody>
       </table>
@@ -226,8 +237,8 @@
       <h2>Your choice</h2>
       <p>
         Usage stats are on by default. Turn off <b>Share usage stats</b> under
-        <b>Settings › Privacy</b> and the app stops sending events from this device straight away.
-        Your choice is kept until you change it.
+        <b>Settings › Privacy</b> and the app stops sending events and crash reports from this
+        device straight away. Your choice is kept until you change it.
       </p>
 
       <h2>How it is used and who handles it</h2>
@@ -241,6 +252,11 @@
           <b>PostHog</b> stores and processes usage events and feedback for us on servers in the
           European Union, and keeps them for at most two years before deleting them. See the
           <a href="https://posthog.com/privacy">PostHog privacy policy</a>.
+        </li>
+        <li>
+          <b>Expo</b>, which also delivers the app's updates, stores and processes crash and error
+          reports for us (its Observe service). See the
+          <a href="https://expo.dev/privacy">Expo privacy policy</a>.
         </li>
       </ul>
       <p>
@@ -265,7 +281,7 @@
         <li><b>Stop sending data:</b> turn off <b>Settings › Privacy › Share usage stats</b>.</li>
         <li>
           <b>Remove everything on your device:</b> delete the app. This removes your workouts,
-          history and settings, and the random ID.
+          history and settings, and the random IDs.
         </li>
         <li>
           <b>Ask us to delete data:</b> because we hold nothing that identifies you by name, we
