@@ -94,13 +94,22 @@
         color: var(--dim);
         font-weight: 600;
       }
+      th:first-child {
+        width: 20%;
+      }
+      th:last-child {
+        width: 30%;
+      }
+      td:first-child {
+        font-weight: 600;
+      }
       ul {
         padding-left: 22px;
       }
       li {
         margin: 6px 0;
       }
-      @media (max-width: 560px) {
+      @media (max-width: 640px) {
         table,
         thead,
         tbody,
@@ -120,7 +129,9 @@
           border: 0;
           padding: 2px 0;
         }
-        td:first-child {
+        td:last-child::before {
+          content: 'Why: ';
+          color: var(--dim);
           font-weight: 600;
         }
       }
